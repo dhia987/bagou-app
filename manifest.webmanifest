@@ -1,2 +1,2 @@
-{ "name": "Bagou", "short_name": "Bagou", "start_url": "./", "display": "standalone", "background_color": "#AEDDF5", "theme_color": "#AEDDF5",
+{ "name": "Bagou", "short_name": "Bagou", "start_url": "./", "display": "standalone", "background_color": "#1E1A4D", "theme_color": "#FFFFFF",
   "icons": [ { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
